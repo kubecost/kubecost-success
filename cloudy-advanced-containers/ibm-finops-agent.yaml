@@ -14,20 +14,20 @@ resources:
     memory: 2048Mi
     ephemeral-storage: 2Gi
 agent:
-  cloudability:
-    enabled: true
-    secret:
-      cloudabilityAccessKey: $public_key
-      cloudabilitySecretKey: $private key
-      cloudabilityEnvId: $environmentID
-      create: true
-    uploadRegion: us-west-2
-    parseMetricData: false
+#  cloudability:
+#    enabled: true
+#    secret:
+#      cloudabilityAccessKey: $public_key
+#      cloudabilitySecretKey: $private key
+#      cloudabilityEnvId: $environmentID
+#      create: true
+#    uploadRegion: us-west-2
+#    parseMetricData: false
   collectorDataSource:
     enabled: true
     retention10m: 6
     retention1d: 2
     retention1h: 3
-    scrapeInterval: 30s
+    scrapeInterval: 60s
   exporter:
     emissionInterval: 1m
